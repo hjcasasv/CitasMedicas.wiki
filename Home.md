@@ -97,16 +97,19 @@ Usar el siguiente comando para clonar el repositorio
 git clone https://github.com/hjcasasv/CitasMedicas.git
 ```
 **Crear nuevo branch**
+
 En AndroidStudio ir a `VCS -> Git -> Branches -> New branch`
 Ingresar nombre para el nuevo branch
 CLick en `Ok`
 
 **Cambiar entre branch**
-En AndroidStudio ir a `VCS -> Git -> Branches
+
+En AndroidStudio ir a `VCS -> Git -> Branches`
 Escoger el branch deseado
 Dar click en `Checkout`
 
 **Commit y push request**
+
 En AndroidStudio ir a `VCS -> Commit`
 Elegir las carpetas a las que se realizara el commit
 Ingresar comentarios del commit
@@ -114,12 +117,14 @@ Click en `Commit and push
 Confirmar la branch a la que se hara push dando click en `Push request`
 
 **Pull request**
-En AndroidStudio ir a `VCS -> Git -> Pull Request
+
+En AndroidStudio ir a `VCS -> Git -> Pull Request`
 Dejar las opciones predefinidas y elegir el branch en el cual se hara el pull
 Dar click en `Pull`
 
 **Merge Request**
-En AndroidStudio ir a `VCS -> Git -> Merge changues
+
+En AndroidStudio ir a `VCS -> Git -> Merge changues`
 Elegir la branch con la que se hara merge
 Dar click en `Merge`
 
