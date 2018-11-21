@@ -14,7 +14,11 @@
 El proyecto consiste en una aplicación para dispositivos android desarollada en java en la cual, el cliente pueda tener un listado de sus proximos eventos en su calendario al igual como un pequeño espacio para notas rapidas, dicha información estaria respaldada de forma local en el dispositivo y de forma remota en los servidores de Google.
 
 ## Requerimientos
-
+1. Servidor de aplicación: AndroidStudio
+2. Base de datos: SQLite
+3. API: Google Calendar
+4. Java version: JDK 8 version 172
+5. Android version: Android 5.0 en adelante
 
 ## Instalación
 
@@ -51,13 +55,75 @@ git clone https://github.com/hjcasasv/CitasMedicas.git
 3. Tocar `Abrir` al finalizar la instalación del archivo APK en el dispositivo android.
 
 ## Configuración
+1. 
 
 ## Uso
+**Vincular cuenta Google**
+1. Abrir aplicación
+2. Seleccionar `Citas`
+3. Tocar `Permitir` a los pop-up cuando se le soliciten los permisos de lectura
+4. Agregar nueva cuenta google o seleccionar una existente
 
-Esta sección se actualizara junto con la entrega final del mismo.
+**Actualizar calendario**
+1. Abrir aplicación
+2. Seleccionar `Citas`
+3. Tocar `Sincronizar eventos`
+
+**Agregar notas**
+1. Abrir aplicación
+2. Seleccionar `Notas`
+3. Tocar `+` en la esquina inferior derecha
+4. Escribir nota
+5. tocar `guardar`
+
+**Modificar nota**
+1. Abrir Aplicación
+2. Seleccionar `Notas`
+3. Tocar nota a modificar
+4. Modificar nota
+5. Tocar `Guardar`
+
+**Borrar notas**
+1. Abrir Aplicación
+2. Seleccionar `Notas`
+3. Tocar `Seleccionar`
+4. Elegir nota a borrar
+5. Tocar `Borrar`
 
 ## Contribución
+**Clonar repositorio**
+Usar el siguiente comando para clonar el repositorio
+```
+git clone https://github.com/hjcasasv/CitasMedicas.git
+```
+**Crear nuevo branch**
+En AndroidStudio ir a `VCS -> Git -> Branches -> New branch`
+Ingresar nombre para el nuevo branch
+CLick en `Ok`
+
+**Cambiar entre branch**
+En AndroidStudio ir a `VCS -> Git -> Branches
+Escoger el branch deseado
+Dar click en `Checkout`
+
+**Commit y push request**
+En AndroidStudio ir a `VCS -> Commit`
+Elegir las carpetas a las que se realizara el commit
+Ingresar comentarios del commit
+Click en `Commit and push
+Confirmar la branch a la que se hara push dando click en `Push request`
+
+**Pull request**
+En AndroidStudio ir a `VCS -> Git -> Pull Request
+Dejar las opciones predefinidas y elegir el branch en el cual se hara el pull
+Dar click en `Pull`
+
+**Merge Request**
+En AndroidStudio ir a `VCS -> Git -> Merge changues
+Elegir la branch con la que se hara merge
+Dar click en `Merge`
 
 ## Roadmap
+
 
 ## Demos
