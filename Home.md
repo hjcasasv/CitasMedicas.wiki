@@ -8,7 +8,6 @@
 * [Uso](#Uso)
 * [Contribución](#Contribución)
 * [Roadmap](#Roadmap)
-* [Demos](#Demos)
 
 ## Descripción
 El proyecto consiste en una aplicación para dispositivos android desarollada en java en la cual, el cliente pueda tener un listado de sus proximos eventos en su calendario al igual como un pequeño espacio para notas rapidas, dicha información estaria respaldada de forma local en el dispositivo y de forma remota en los servidores de Google.
@@ -18,7 +17,8 @@ El proyecto consiste en una aplicación para dispositivos android desarollada en
 2. Base de datos: SQLite
 3. API: Google Calendar
 4. Java version: JDK 8 version 172
-5. Android version: Android 5.0 en adelante
+5. Android version: Android 4.0 o superior
+6. Requerimientos especiales: Se requiere una conexión estable a internet y una cuenta de Google
 
 ## Instalación
 
@@ -129,6 +129,6 @@ Elegir la branch con la que se hara merge
 Dar click en `Merge`
 
 ## Roadmap
-
-
-## Demos
+**Futuros requerimientos**
+1. Conexión con diferentes servidores de calendario (outlook, icloud, etc).
+2. Integración con dispositivos iOS
