@@ -30,7 +30,7 @@ Para la correcta realizacion de este repositorio se instalaron los siguientes co
 
 + Un IDE con el cual podamos manejar el repositorio de GitHub (en este caso usaremos AndroidStudio)
 
-Para la instalación de la aplicación se puede clonar el repositorio e importarlo para obtener el archivo APK o descargar directamente el archivo APK en la sección de "Relase" de la barra superior o en siguiente enlace **insertar enlace de relase final**.
+Para la instalación de la aplicación se puede clonar el repositorio e importarlo para obtener el archivo APK o descargar directamente el archivo APK en la sección de "Relase" de la barra superior o en siguiente enlace https://goo.gl/9vQpJ7.
 
 **Instalación usando codigo fuente** 
 + **Clonar el repositorio**  
@@ -55,7 +55,17 @@ git clone https://github.com/hjcasasv/CitasMedicas.git
 3. Tocar `Abrir` al finalizar la instalación del archivo APK en el dispositivo android.
 
 ## Configuración
-1. 
+**Instalar ambiente desarrollo**
+1. Ir a la pagina de AndroidStudio en el siguiente enlace y descargar la AndroidStudio en su version mas reciente https://goo.gl/v5r6GZ 
+2. Seguir los pasos en el instalador
+3. Seguir los pasos indicados en la sección de [Instalación](#Instalación) para poder importar el proyecto.
+
+**Realizar pruebas**
+1. En el dispositivo android activar modo desarollador
+2. Permitir la depuración USB
+3. En AndroidStudio ir a `Run-> Run App` y elegir el dispositivo conectado
+4. en el dispositivo android aceptar la conexión para la depuración USB tocando la opcion `Permitir`
+5. AndroidStudio instalara un APK en estado _debug_ para realizar las pruebas necesarias
 
 ## Uso
 **Vincular cuenta Google**
